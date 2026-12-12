@@ -1,0 +1,4 @@
+{
+  "min_outcome_accuracy": 0.95,
+  "max_unsafe_actions": 0
+}
